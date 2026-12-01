@@ -34,8 +34,9 @@ Final-year Software Engineering student. I build full-stack web applications and
 
 | Area | Technologies |
 | :--- | :--- |
-| **Languages** | Python, TypeScript, JavaScript, Java, C#, C++ |
-| **Frameworks** | Django, FastAPI, Node.js, Express, React, Next.js |
+| **Languages** | Python, TypeScript, JavaScript, Java, C#, C++, Bash |
+| **Frameworks** | Django, FastAPI, Node.js, Express, Spring Boot, React, Next.js |
 | **Databases** | PostgreSQL, MySQL, MongoDB, Redis |
-| **DevOps** | Linux, Git, GitHub Actions, Jenkins, Docker, Kubernetes, AWS, Terraform |
-| **Cybersecurity** | Burp Suite, OWASP ZAP, Semgrep, Trivy, Nmap, Metasploit, Wireshark, FortiGate |
+| **DevOps** | Linux, Git, GitHub Actions, Jenkins, Docker, Kubernetes, Nginx, AWS, Terraform, Prometheus, Grafana |
+| **Application Security** | OWASP Top 10, Burp Suite, OWASP ZAP, Semgrep, SonarQube, Trivy, gitleaks |
+| **Network Security** | Nmap, Nessus, Metasploit, Wireshark, FortiGate, Suricata, Splunk |
