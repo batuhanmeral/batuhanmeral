@@ -10,11 +10,11 @@ Final-year Software Engineering student. I build full-stack web applications and
 
 ### Focus Areas
 
-- **Full-Stack Development:** Web applications with Django, FastAPI, Node.js and React. REST API design, PostgreSQL data modeling and responsive interfaces.
-- **Application Security:** Secure code review guided by the OWASP Top 10. Manual web and API testing with Burp Suite and OWASP ZAP.
+- **Full-Stack Development:** Web applications with REST APIs and responsive interfaces. Relational data modeling and real-time features such as notifications.
+- **Application Security:** Secure code review and manual web and API security testing. Finding and fixing common vulnerabilities such as injection, broken access control and authentication flaws.
 - **Identity & Session Security:** JWT access/refresh token rotation, TOTP-based 2FA and brute-force lockout. Role-based access control and audit logging.
-- **DevSecOps:** SAST, DAST, secret, dependency and container scanning in CI/CD. GitHub Actions workflows with Semgrep, Trivy, gitleaks and OWASP ZAP.
-- **Network Security:** Network scanning and traffic analysis with Nmap and Wireshark. Lab-based penetration testing with Metasploit. Firewall configuration on FortiGate.
+- **DevSecOps:** Automated SAST, DAST, secret, dependency and container scanning in CI/CD pipelines. Containerized deployment and infrastructure as code.
+- **Network Security:** Network scanning, vulnerability assessment and traffic analysis. Penetration testing, intrusion detection and firewall configuration.
 
 ---
 
