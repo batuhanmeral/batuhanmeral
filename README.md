@@ -6,8 +6,6 @@
 
 I'm a final-year Software Engineering student focused on application security (AppSec) and DevSecOps. I have experience building full-stack web applications. In my projects, I've implemented protections against OWASP Top 10 vulnerabilities and integrated SAST, DAST, and secret scanning into CI/CD pipelines. I'm open to internship and job opportunities.
 
----
-
 ### Focus Areas
 
 - **Application Security:** Secure code review and manual security testing of web apps and APIs. Finding and fixing common vulnerabilities such as injection, broken access control and authentication flaws.
@@ -15,8 +13,6 @@ I'm a final-year Software Engineering student focused on application security (A
 - **Identity & Session Security:** JWT access/refresh token rotation, TOTP-based 2FA and account lockout after failed login attempts. Role-based access control and audit logging.
 - **DevSecOps:** Automated SAST, DAST, secret, dependency and container scanning in CI/CD pipelines. Containerized deployment and infrastructure as code.
 - **Network Security:** Network scanning, vulnerability assessment and traffic analysis. Penetration testing, intrusion detection and firewall configuration.
-
----
 
 ### Projects
 
@@ -27,8 +23,6 @@ I'm a final-year Software Engineering student focused on application security (A
 | [**Dispatch**](https://github.com/batuhanmeral/helpdesk) | Help desk application. Auto-assigns tickets with a least-loaded algorithm, using round-robin as a tie-breaker. Tracks SLAs in business hours and includes a Kanban board. |
 | [**Algoritmalar**](https://github.com/batuhanmeral/dsa-visualizer) | Algorithm visualization platform. Animates 58 algorithms in 10 categories step by step and highlights the C code line being executed. Live at [algoritmalar.com](https://algoritmalar.com). |
 | [**Sinema Arşivi**](https://github.com/batuhanmeral/cinema-archive) | Cult film archive. Bilingual, with data from TMDB and Wikidata. Live at [sinemaarsivi.com](https://sinemaarsivi.com). |
-
----
 
 ### Skills
 
