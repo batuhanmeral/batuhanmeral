@@ -1,8 +1,8 @@
 # Batuhan Meral
 
-**Software Engineering Student · AppSec & DevSecOps · Full-Stack Development**
+**Software Engineering Student | AppSec & DevSecOps | Full-Stack Development**
 
-[Portfolio](https://batuhanmeral.com) · [LinkedIn](https://www.linkedin.com/in/batuhanmeral/) · [Email](mailto:batuhanmeral55@outlook.com)
+[Portfolio](https://batuhanmeral.com) | [LinkedIn](https://www.linkedin.com/in/batuhanmeral/) | [Email](mailto:batuhanmeral55@outlook.com)
 
 I'm a final-year Software Engineering student focused on application security (AppSec) and DevSecOps. I have experience building full-stack web applications. In my projects, I've implemented protections against OWASP Top 10 vulnerabilities and integrated SAST, DAST, and secret scanning into CI/CD pipelines. I'm open to internship and job opportunities.
 
